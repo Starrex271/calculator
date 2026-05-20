@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator</title>
+</head>
+
+<body>
+
+    <div class="dot-white"></div>
+
+    <div class="scene">
+
+        <!-- GLASS CALCULATOR -->
+        <div class="calc calc-glass">
+            <!-- From Uiverse.io by gharsh11032000 -->
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+            <div class="display">
+                <div class="expr"></div>
+                <div class="result">0</div>
+            </div>
+            <div class="btn-grid">
+                <!-- Row 2: Ac, del, /, * -->
+                <button class="btn btn-num">Ac</button>
+                <button class="btn btn-num">⌫</button>
+                <button class="btn btn-op">/</button>
+                <button class="btn btn-op">*</button>
+                <!-- Row 3: 7 8 9 - -->
+                <button class="btn btn-num">7</button>
+                <button class="btn btn-num">8</button>
+                <button class="btn btn-num">9</button>
+                <button class="btn btn-op">−</button>
+                <!-- Row 4: 4 5 6 + -->
+                <button class="btn btn-num">4</button>
+                <button class="btn btn-num">5</button>
+                <button class="btn btn-num">6</button>
+                <button class="btn btn-op">+</button>
+                <!-- Row 5: 1 2 3 -->
+                <button class="btn btn-num">1</button>
+                <button class="btn btn-num">2</button>
+                <button class="btn btn-num">3</button>
+                <button class="btn btn-op">%</button>
+                <button class="btn btn-num">.</button>
+                <!-- Row 6: 0 . -->
+                <button class="btn btn-zero"
+                    style="grid-column: span 2; background:rgba(255, 255, 255, 0.55); color:rgba(30, 50, 100, 0.85);">0</button>
+                <button class="btn btn-eq">=</button>
+
+            </div>
+        </div>
+
+        <!-- DARK CALCULATOR -->
+        <div class="calc calc-dark">
+            <!-- From Uiverse.io by gharsh11032000 -->
+            <label class="switch">
+                <input type="checkbox">
+                <span class="slider"></span>
+            </label>
+            <div class="display">
+                <div class="expr"></div>
+                <div class="result">0</div>
+            </div>
+            <div class="btn-grid">
+                <!-- Row 2: Ac, del, /, * -->
+                <button class="btn btn-ac">Ac</button>
+                <button class="btn btn-num">⌫</button>
+                <button class="btn btn-op">/</button>
+                <button class="btn btn-op">*</button>
+                <!-- Row 3: 7 8 9 - -->
+                <button class="btn btn-num">7</button>
+                <button class="btn btn-num">8</button>
+                <button class="btn btn-num">9</button>
+                <button class="btn btn-op">−</button>
+                <!-- Row 4: 4 5 6 + -->
+                <button class="btn btn-num">4</button>
+                <button class="btn btn-num">5</button>
+                <button class="btn btn-num">6</button>
+                <button class="btn btn-op">+</button>
+                <!-- Row 5: 1 2 3 + tall = -->
+                <button class="btn btn-num">1</button>
+                <button class="btn btn-num">2</button>
+                <button class="btn btn-num">3</button>
+                <button class="btn btn-op">%</button>
+                <button class="btn btn-num">.</button>
+                <!-- Row 6: 0 . -->
+                <!-- Row 6 dark calc -->
+                <button class="btn btn-zero" style="grid-column: span 2; background:#2e2e42; color:#4b84ed;">0</button>
+                <button class="btn btn-eq">=</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
